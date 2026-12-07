@@ -1,10 +1,7 @@
-const cars = [{
-  type : "Nomal", price: "Cheap"
-},
-{
-  type : "Luxuary", price: "Expensive"
-}
-]
-const prices = cars.map((car) => {
-  return cars.price
-})
+let result = 2 + 5;
+let userName = "John";
+
+
+result = `hello ${userName}`;
+result = false;
+console.log(result);
