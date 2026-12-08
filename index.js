@@ -1,7 +1,9 @@
-let result = 2 + 5;
-let userName = "John";
+let gender = 'male';
+let result = {
+    name: 'John',
+    age: 30,
+    gender,
+}
 
-
-result = `hello ${userName}`;
-result = false;
-console.log(result);
+console.log(result.age);
+result.hasPets = true;
