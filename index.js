@@ -1,5 +1,5 @@
 let ok = false;
-let maybeOk = false
+let result = ok ? "Good" : `Bad`;
 
 if(ok) {
     console.log('ok');
