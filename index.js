@@ -1,5 +1,10 @@
-function add(a,b) {
-    return a + b
-}
+const person = {
+  name: "Yoshipi",
+  sayHi: function () {
+    return "hi";
+  },
+};
 
-add(3,4)
+console.log(person.sayHi());
+
+const sayhi = name => `Hi ${name}`;
